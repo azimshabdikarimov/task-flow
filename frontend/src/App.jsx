@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Login from "./login.jsx";
+import Login from "./Login.jsx";
 import Categories from "./Categories.jsx";
 import Workouts from "./Workouts.jsx";
 import Exercise from "./Exercise.jsx";

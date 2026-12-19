@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+*.db
+*.db-journal
+dev.db
+dev_backup.db
+dist/
+build/
+.expo/
+web-build/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
